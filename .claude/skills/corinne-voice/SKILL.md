@@ -40,6 +40,7 @@ Short pieces (a build card, a one-paragraph blurb) compress this to: what it is,
 ## Punctuation and mechanics
 
 - **No em dashes.** Ever. Use a colon, a semicolon, parentheses, or a new sentence. She leans on semicolons and colons a lot: "It failed; the arm twitched in place." "This travel and fabrication wasn't easy: during one fitting, we blew the circuit of the mainland facility we worked in."
+- **No `|` or `·` as delimiters.** Not in card metadata, kickers, footers, or page titles. Use commas or a colon.
 - Oxford comma, contractions, first person singular ("I"), "we" for her team or family.
 - Sentences vary. Mostly medium, some long and chatty, the occasional fragment for punch. Not a staccato drumbeat of short sentences.
 - Plain words over impressive ones: "built," "broke," "fixed," "learned," not "architected," "leveraged," "reimagined."
